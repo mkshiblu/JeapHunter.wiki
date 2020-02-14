@@ -16,3 +16,15 @@ org.eclipse.core.runtime
 org.eclipse.ui.console
 org.eclipse.jdt.launching
 ````
+
+
+- How to add workspace projects
+
+````java
+IWorkspace workspace = ResourcesPlugin.getWorkspace();
+IWorkspaceRoot root = workspace.getRoot();
+IProject[] projects = root.getProjects();
+IPackageFragment[] packages = JavaCore.create(project).getPackageFragments();
+ICompilationUnit iunit[] = packageFragment.getCompilationUnits()
+CompilationUnit parsedCompilationUnit = parse(iunit);
+````
